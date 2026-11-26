@@ -19,7 +19,7 @@ the left, see engraved sheet music on the right, and press play.
 - **Fully offline sound**: a bundled sound bank, no internet needed (see below)
 - Multi-voice scores, drums (`%%MIDI channel 10`, `%%MIDI drummap`), tunebooks with many `X:` tunes
 - Light, dark and auto (follow Windows) themes; custom notation, paper and cursor colours
-- Zoom, recent files, drag & drop of `.abc` files onto the window
+- Zoom, recent files
 - UTF-8 and legacy Windows-1252 files, with or without BOM, LF or CRLF: whatever the file used is
   written back unchanged; saves are atomic
 
