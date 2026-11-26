@@ -1,0 +1,22 @@
+X:1
+T:Rock Steady
+C:Wildcat (original)
+M:4/4
+L:1/8
+Q:1/4=110
+R:rock
+% Drum voice: percussion clef on MIDI channel 10. drummap maps each note to a General MIDI
+% percussion key: C = bass drum (36), c = snare (38), ^g = closed hi-hat (42).
+%%MIDI drummap C 36
+%%MIDI drummap c 38
+%%MIDI drummap ^g 42
+%%score 1 2
+V:1 clef=treble name="Guitar" snm="Gt."
+V:2 clef=perc name="Drums" snm="Dr."
+K:Am
+V:1
+%%MIDI program 25
+|: "Am"A2 c2 e2 c2 | "G"B2 d2 g2 d2 | "F"A2 c2 f2 c2 | "E7"B2 ^G2 e4 :|
+V:2
+%%MIDI channel 10
+|: C^g c^g C C c^g | C^g c^g C C c^g | C^g c^g C C c^g | C^g c^g C C cc :|

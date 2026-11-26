@@ -1,0 +1,33 @@
+% A small tunebook: three tunes in different meters and keys.
+X:1
+T:The Wildcat Jig
+C:Wildcat (original)
+M:6/8
+L:1/8
+Q:3/8=120
+R:jig
+K:D
+|: "D"AFA dFA | "G"BGB dBG | "D"AFA dfe | "A7"edc "D"d3 :|
+|: "D"fdf afd | "G"gfg bag | "D"fdf "A7"ecA | "D"d3 d3 :|
+
+X:2
+T:Midnight Waltz
+C:Wildcat (original)
+M:3/4
+L:1/4
+Q:1/4=108
+R:waltz
+K:Am
+|: "Am"A B c | "Dm"d2 c | "E7"B ^G B | "Am"A3 | "F"c d e | "G"f2 e | "E7"d B ^G | "Am"A3 :|
+|: "C"e d c | "G"B2 G | "Am"A c e | "E7"^g2 e | "Am"a e c | "Dm"d2 f | "E7"e B ^G | "Am"A3 :|
+
+X:3
+T:Fast Wildcat Reel
+C:Wildcat (original)
+M:4/4
+L:1/8
+Q:1/4=168
+R:reel
+K:Edor
+|: "Em"E2 BE BE BE | "Em"E2 BE B2 AF | "D"D2 AD FD AD | "D"D2 FD A2 df |
+"Em"e2 ge be ge | "Em"e2 ge b2 ag | "D"f2 af d2 fe | "Em"e2 B2 E4 :|

@@ -1,0 +1,13 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Rendered at build time from a SoundFont (tools/make_soundbank.py)
+src/wildcat_abc_notation/assets/soundbank/
