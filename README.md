@@ -8,9 +8,14 @@ the left, see engraved sheet music on the right, and press play.
 ## Features
 
 - **Live notation**: the score re-renders as you type, powered by [abcjs](https://www.abcjs.net/)
-- **Editor** next to the score, with a toggle to give the notation the whole window
+- **Editor** next to the score, with a toggle to give the notation the whole window; parse
+  warnings are listed under it (click one to jump to the spot), and clicking a note selects its text
 - **Playback** with a moving cursor: play/pause, tempo, loop, and instrument override
   (or play each voice with the instrument written in the tune, `%%MIDI program`)
+- **Click to seek**: click anywhere on the score to jump to the nearest note or bar, while playing or
+  stopped
+- **Three cursor styles**: a bar across the whole system, a dot under it, or highlighting of the
+  sounding notes, rests and bar lines in every voice
 - **Fully offline sound**: a bundled sound bank, no internet needed (see below)
 - Multi-voice scores, drums (`%%MIDI channel 10`, `%%MIDI drummap`), tunebooks with many `X:` tunes
 - Light, dark and auto (follow Windows) themes; custom notation, paper and cursor colours
@@ -26,8 +31,8 @@ the left, see engraved sheet music on the right, and press play.
 | <kbd>Ctrl</kbd>+<kbd>O</kbd>                           | Open file                     |
 | <kbd>Ctrl</kbd>+<kbd>S</kbd> / <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> | Save / Save as |
 | <kbd>Ctrl</kbd>+<kbd>E</kbd>                           | Show / hide the editor        |
-| <kbd>Space</kbd>                                       | Play / pause                  |
-| <kbd>Ctrl</kbd>+<kbd>=</kbd> / <kbd>-</kbd> / <kbd>0</kbd> | Zoom in / out / reset     |
+| <kbd>Space</kbd> (outside the editor)                  | Play / pause                  |
+| <kbd>Ctrl</kbd>+<kbd>=</kbd> / <kbd>-</kbd> / <kbd>0</kbd>, <kbd>Ctrl</kbd>+wheel | Zoom in / out / reset |
 
 Command line: `WildcatABC.exe [file.abc]`
 
