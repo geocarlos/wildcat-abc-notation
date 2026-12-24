@@ -64,6 +64,7 @@
       if (!warpChanged && !programChanged) return;
 
       const wasPlaying = this.state === 'playing';
+      const wasLoading = this.state === 'loading';
       let pos = this._currentPos();
       if (wasPlaying) this._stopAudio();
       this._token++; // also cancels a load that is still in flight
@@ -78,7 +79,8 @@
       this._buildTimer();
       this.posMs = pos;
       if (this.timer) this._place(pos);
-      if (wasPlaying) { this._setState('paused'); this.play(); }
+      if (wasPlaying) this._setState('paused');
+      if (wasPlaying || wasLoading) this.play(); // a Play that was still loading carries on with the new audio
     },
 
     /* ---- Transport ---- */
@@ -99,11 +101,12 @@
       } catch (e) { /* surfaced by init below */ }
 
       if (!this.synthPromise) this._setState('loading');
+      const load = this._ensureSynth();
       let synth;
       try {
-        synth = await this._ensureSynth();
+        synth = await load;
       } catch (e) {
-        this.synthPromise = null;
+        if (this.synthPromise === load) this.synthPromise = null; // a newer load may have replaced this one
         if (token === this._token) {
           this._setState(this.posMs > 0 ? 'paused' : 'stopped');
           this.onError(e && e.message ? e.message : 'Could not load the sound: ' + (e && e.status ? e.status : e));
