@@ -45,7 +45,7 @@ association. The association registers an "Open with" entry, and also makes the 
 choose it yourself: right-click an `.abc` file, *Open with*, *Choose another app*,
 **Wildcat ABC Notation**, *Always*.
 
-Silent install: `WildcatABC-Setup-0.1.0.exe /VERYSILENT /SUPPRESSMSGBOXES`
+Silent install: `WildcatABC-Setup-0.1.1.exe /VERYSILENT /SUPPRESSMSGBOXES`
 
 Requires Windows 10 1809+ (x64) and the Microsoft Edge WebView2 Runtime (preinstalled on Windows 11).
 
